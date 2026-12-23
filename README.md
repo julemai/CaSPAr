@@ -1,4 +1,4 @@
-Please note that CaSPAr is currently not operational. Please direct all questions to Jongho Keum (jkeum@mcmaster.ca) and Paulin Coulibaly (couliba@mcmaster.ca) at McMaster University.
+*Please note that CaSPAr is currently not operational. Please direct all questions to Jongho Keum (jkeum@mcmaster.ca) and Paulin Coulibaly (couliba@mcmaster.ca) at McMaster University.*
 
 
 Please find the French version of this README [here](README_fr.md). <br>
